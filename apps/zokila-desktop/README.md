@@ -1,8 +1,8 @@
 # Zokila Desktop Prototype
 
-This is the Electron desktop prototype for **走起啦 · Zokila**, with a React + TypeScript renderer. It renders a read-only travel itinerary from local demo data, while the surrounding UI still reflects an earlier manufacturing market-research prototype. The active product direction is a consumer travel and mobility assistant; see `../../PRODUCT_CONTEXT.md` and `../../docs/decisions/0004-consumer-travel-direction.md`.
+This is the Electron desktop prototype for **走起啦 · Zokila**, with a React + TypeScript renderer. Its active screen now uses travel language throughout: trip overview, daily itinerary, review notes, sources, and a local trip request form. The active product direction is a consumer travel and mobility assistant; see `../../PRODUCT_CONTEXT.md` and `../../docs/decisions/0004-consumer-travel-direction.md`.
 
-The current visual direction is inspired by the macOS Apple Music playlist layout: a library sidebar, spacious project cover/header, evidence rows, and a floating assistant composer. The global accent is Manchester City sky blue. All artwork and styling in the app are authored for this product; the Apple Design Resources kit is not embedded.
+The current visual direction is inspired by the macOS Apple Music playlist layout: a library sidebar, spacious trip cover/header, itinerary rows, and a floating assistant area. The global accent is Manchester City sky blue. All artwork and styling in the app are authored for this product; the Apple Design Resources kit is not embedded.
 
 ## Develop and run
 
@@ -28,8 +28,7 @@ The active renderer entry point is `index.html`, which mounts React from `src/ma
 
 ## Current UI slice
 
-- Read-only travel itinerary with kind, evidence status, source date, user-confirmed marker, and assumptions, all from local demo data.
-- React components for the desktop research workspace, brief, source list, and assistant composer.
-- New research form for client, product, market, and research question.
-- Local-only chat composer and navigation interactions that clearly state they are demos.
+- Read-only travel itinerary with kind, evidence status, source date, user-confirmed marker, and four separate review-note lists, all from local demo data.
+- A trip request form collects destination, dates, party size, pace, optional budget, interests, and constraints into `TripRequest`. Submitting keeps the input only in the current page and shows an honest empty itinerary state.
+- Sidebar navigation jumps to real sections. The assistant area states that Pi Agent is not connected and offers only the working trip form.
 - macOS traffic-light and Windows minimize/maximize/close controls use a narrow preload API; Electron renderer has no Node integration, with context isolation and sandboxing enabled.
