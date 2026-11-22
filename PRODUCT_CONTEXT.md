@@ -31,7 +31,7 @@ This direction is newly selected but its target segment, highest-value trip type
 
 ## Current Implementation
 
-The Electron + React/TypeScript prototype lives at `apps/zokila-desktop/`. It now renders a read-only travel itinerary from local demo data, while the surrounding page still contains market-research content. Trip input, editing, real travel sources, and Pi SDK integration are not implemented. For entry points, verification history and blockers, read the dated `docs/AGENT_HANDOFF.md` and check the current code.
+The Electron + React/TypeScript prototype lives at `apps/zokila-desktop/`. Its active screen now uses travel content throughout and renders a read-only itinerary from local demo data. A trip form collects input into `TripRequest` in page memory; it does not generate or save an itinerary. Editing stops, real travel sources, and Pi SDK integration are not implemented. Archived static market-research files remain outside the active renderer. For entry points, verification history and blockers, read the dated `docs/AGENT_HANDOFF.md` and check the current code.
 
 ## Visual Direction
 
